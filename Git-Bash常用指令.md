@@ -25,3 +25,16 @@ $git status ##檢視git目錄狀況
 $git rm --cached {{file name}} ##收回staging area的內容
 
 $git commit -m "{{message}}" ##提交至git directory，必須加提交訊息
+
+# Git Log
+
+$git log ##顯示歷史紀錄
+
+$git log --oneline ##顯示歷史紀錄並將每條歷史紀錄縮為單行
+
+$git log {{file name}} ##顯示該檔案的歷史紀錄
+
+$git log {{since ID}}..{{until ID}} ##顯示Since Id ~~ until Id之間的提交
+
+$git log -n {{limit}} ##顯示limte筆提交
+
