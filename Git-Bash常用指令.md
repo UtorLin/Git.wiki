@@ -1,4 +1,4 @@
-設定使用者名稱及信箱
+# 設定使用者名稱及信箱
 
 $git config --global use.name "{{Type User Name}}"
 
@@ -10,7 +10,7 @@ $vi ~/.gitconfig ##使用Vi編輯global config
 
 $git init ##initialize git
 
-########################################################################################################################
-Clone Git Res
+
+# Clone Git Res
 
 $git clone {{url}} 
