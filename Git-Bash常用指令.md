@@ -1,4 +1,5 @@
 設定使用者名稱及信箱
+
 $git config --global use.name "{{Type User Name}}"
 
 $git config --global use.email "{{Type User Email}}"
