@@ -9,3 +9,8 @@ $git config --global --list  ##查看設定內容
 $vi ~/.gitconfig ##使用Vi編輯global config
 
 $git init ##initialize git
+
+
+Clone Git Res
+
+$git clone {{url}} 
