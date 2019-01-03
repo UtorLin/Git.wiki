@@ -14,3 +14,13 @@ $git init ##initialize git
 # Clone Git Res
 
 $git clone {{url}} 
+
+# Git 提交更改
+
+$git add {{file name}} ##加入至staging area
+
+$git status ##檢視git目錄狀況
+
+$git rm --cached {{file name}} ##收回staging area的內容
+
+$git commit -m "{{message}}" ##提交至git directory，必須加提交訊息
