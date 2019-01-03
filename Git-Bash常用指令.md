@@ -20,6 +20,7 @@ $git clone {{url}}
 $git add {{file name}} ##加入至staging area
 
 $git status ##檢視git目錄狀況
+(git status 預設為--long -s比較清楚)
 
 $git rm --cached {{file name}} ##收回staging area的內容
 
