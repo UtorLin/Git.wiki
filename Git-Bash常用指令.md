@@ -26,6 +26,8 @@ $git rm --cached {{file name}} ##收回staging area的內容
 
 $git commit -m "{{message}}" ##提交至git directory，必須加提交訊息
 
+$git commit -am "{{message}}" ##提交至git directory，且先做掉add部分
+
 # Git Log
 
 $git log ##顯示歷史紀錄
@@ -48,4 +50,7 @@ $git checkout {{Branch-Name}}
 
 $git checkout {{commit Id}}
 
+#### Head 指的是指向某一分支的指標，可當作 Head 是指現在處在哪一個分支 ####
+#### detached HEAD指斷頭，就是Head目前在某一個commit，而該commit並沒有任何一個分支指向他，此時若跳去其他的branch，則Head在此處做的任何修改都將消失，但可以於該處開立branch以便保存 ####
 
+$git checkout -b {{branch-Name}} ##於此處開設名稱為{{branch-Name}}的分支
