@@ -91,3 +91,8 @@ $Git Clean -df ##刪除當前目錄未追蹤的文件或目錄
 $Git Clean -xf ##刪除當前目錄未追蹤的文件或目錄，即使已定義在git ignore下一樣刪除
 
 ##進行Git Clean的時候並不會對已設定在git ignore的檔案進行刪除
+
+# Git Pull
+
+$Git pull origin {{遠端主機名}} {{遠端Branch name}}:{{本地Branch name}} 
+遠端主機名預設為origin
