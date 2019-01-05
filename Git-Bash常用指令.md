@@ -77,3 +77,11 @@ hard     工作目錄：捨去  暫存目錄：捨去
 
 
 $git reset Head --{{mode}}
+
+#Git Clean
+
+Git Clean用於刪除Git位址中沒有被追蹤的檔案，配合reset --hard可以做到「完全」回復到某一版本。
+
+$Git Clean -n ##顯示會被刪除的檔案，並不會實際刪除，換言之這是個演習。
+
+$Git Clean -f {{path}} ##實際刪除檔案//實際刪除特定目錄檔案
