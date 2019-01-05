@@ -85,3 +85,5 @@ Git Clean用於刪除Git位址中沒有被追蹤的檔案，配合reset --hard�
 $Git Clean -n ##顯示會被刪除的檔案，並不會實際刪除，換言之這是個演習。
 
 $Git Clean -f {{path}} ##實際刪除檔案//實際刪除特定目錄檔案
+
+##進行Git Clean的時候並不會對已設定在git ignore的檔案進行刪除
