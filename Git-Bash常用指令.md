@@ -59,4 +59,4 @@ $git checkout {{commit-id}} {{file-name}} ##回復特定檔案，且回復到某
 
 # Git Revert
 
-$git revert Head ##回復至上一個commit，此處的回復並不是真的回復，而是退版重新commit，git log亦會顯示
+$git revert Head ##回復至上一個commit，此處的回復並不是真的回復，而是退版重新commit，git log亦會顯示，直觀的說，用這個方式進行回復亦可檢視之前的snapshot
