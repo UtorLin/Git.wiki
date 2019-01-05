@@ -55,4 +55,4 @@ $git checkout {{commit Id}}
 
 $git checkout -b {{branch-Name}} ##於此處開設名稱為{{branch-Name}}的分支
 
-$git checkout {{commit-id}} {{file-name}} ##回復特定檔案，且回復到某個commit狀態，之後git commit -am即可
+$git checkout {{commit-id}} {{file-name}} ##回復特定檔案，且回復到某個commit狀態，之後git commit -am即可，如果後悔了可以透過 $git checkout head {{file-name}} 再次回復
