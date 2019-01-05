@@ -38,3 +38,14 @@ $git log {{since ID}}..{{until ID}} ##顯示Since Id ~~ until Id之間的提交
 
 $git log -n {{limit}} ##顯示limte筆提交
 
+# Git Checkout
+
+該指令可以使Head指向某一分支 ex.
+
+$git checkout {{Branch-Name}}
+
+亦可使Head指向某一commit
+
+$git checkout {{commit Id}}
+
+
