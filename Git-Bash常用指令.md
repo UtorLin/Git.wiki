@@ -60,3 +60,16 @@ $git checkout {{commit-id}} {{file-name}} ##回復特定檔案，且回復到某
 # Git Revert
 
 $git revert Head ##回復至上一個commit，此處的回復並不是真的回復，而是退版重新commit，git log亦會顯示，換句話說，用這個方式進行回復亦可檢視之前的snapshot
+
+# Git Reset
+
+同Revert，但是退回方式是直接抹去
+
+默設為Mixed mode，可手動調整為soft or hard
+
+差別如下：
+soft     工作目錄：不變  暫存目錄：不變
+mixed    工作目錄：不變  暫存目錄：捨去
+hard     工作目錄：捨去  暫存目錄：捨去
+
+$git reset Head --{{mode}}
