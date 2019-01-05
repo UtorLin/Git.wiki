@@ -68,6 +68,7 @@ $git revert Head ##回復至上一個commit，此處的回復並不是真的回�
 默設為Mixed mode，可手動調整為soft or hard
 
 差別如下：
+
 soft     工作目錄：不變  暫存目錄：不變
 
 mixed    工作目錄：不變  暫存目錄：捨去
