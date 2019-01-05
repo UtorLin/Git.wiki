@@ -54,3 +54,5 @@ $git checkout {{commit Id}}
 #### detached HEAD指斷頭，就是Head目前在某一個commit，而該commit並沒有任何一個分支指向他，此時若跳去其他的branch，則Head在此處做的任何修改都將消失，但可以於該處開立branch以便保存 ####
 
 $git checkout -b {{branch-Name}} ##於此處開設名稱為{{branch-Name}}的分支
+
+$git checkout {{commit-id}} {{file-name}} ##回復特定檔案，且回復到某個commit狀態，之後git commit -am即可
