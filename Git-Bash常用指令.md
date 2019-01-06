@@ -98,3 +98,5 @@ $Git pull origin {{遠端主機名}} {{遠端Branch name}}:{{本地Branch name}}
 遠端主機名預設為origin
 
 $Git push origin {{遠端主機名}} {{遠端Branch name}}:{{本地Branch name}} 
+
+遠端https://blog.longwin.com.tw/2013/11/git-create-remote-branch-2013/
