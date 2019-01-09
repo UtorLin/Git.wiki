@@ -102,14 +102,21 @@ $Git push origin {{遠端主機名}} {{遠端Branch name}}:{{本地Branch name}}
 # Git Branch & merge
 
 $git branch -a 顯示本地與遠端所有分支
+
 $git branch -r 顯示遠端分支
+
 $git branch    顯示本地分支
+
 $git branch -m {{branch-1}} {{branch-2}} 修改分支名稱從1=>2
+
 $git branch -d {{branch-name}} 刪除分支
+
 $git brnach -D {{branch-name}} 強制刪除分支 //主要原因是Branch的用意就是用來做不影養master的修改
-因此若你的branch
+
+因此若你的branch沒有進行commit的動作，那你要他幹嘛?會不會是你忘記commit? GIT大概是這樣想的
 
 $git checkout -b {{branch-name}} master //創造與master一模一樣的歷程的分支，其中master可以替換成其他分支，即是base於其他分支創造
+
 $git log --oneline --decorater -graph -all //顯示現在的分支圖
 
 備註 checkout branch會更新工作目錄的文件以匹配該分支的內容
