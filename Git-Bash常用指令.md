@@ -117,7 +117,7 @@ $git brnach -D {{branch-name}} 強制刪除分支 //主要原因是Branch的用�
 
 $git checkout -b {{branch-name}} master //創造與master一模一樣的歷程的分支，其中master可以替換成其他分支，即是base於其他分支創造
 
-$git log --oneline --decorater -graph -all //顯示現在的分支圖
+$git log --oneline --decorate --graph --all //顯示現在的分支圖
 
 備註 checkout branch會更新工作目錄的文件以匹配該分支的內容
 
